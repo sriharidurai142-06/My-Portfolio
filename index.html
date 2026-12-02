@@ -1,867 +1,363 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="en" class="no-js">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Personal Portfolio</title>
-
-  <!--
-    - favicon
-  -->
-  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
-
-  <!--
-    - custom css link
-  -->
-  <link rel="stylesheet" href="./assets/css/style.css">
-
-  <!--
-    - google font link
-  -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Srihari D — Senior Process Associate · Automation & Dashboards</title>
+  <meta name="description" content="Srihari D, Senior Process Associate from Coimbatore — data handling, e-commerce operations, image annotation, Power BI dashboards, and the automation tools and internal apps built to speed them up.">
+  <meta name="theme-color" content="#07080c">
+  <meta property="og:title" content="Srihari D — Automation, Tools & Dashboards">
+  <meta property="og:description" content="Senior Process Associate turning manual data work into automated tools, internal apps and Power BI dashboards.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <script>
+    try { if (localStorage.getItem("theme") === "light") document.documentElement.setAttribute("data-theme", "light"); } catch (e) {}
+  </script>
 </head>
-
 <body>
 
-  <!--
-    - #MAIN
-  -->
+<div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+<div class="scroll-progress" aria-hidden="true"></div>
 
-  <main>
+<!-- Icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
+  <symbol id="i-brief" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+  <symbol id="i-grad" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></symbol>
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7l10-5Z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15z"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-ur" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+  <symbol id="i-terminal" viewBox="0 0 24 24"><path d="m4 17 6-5-6-5M12 19h8"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></symbol>
+  <symbol id="i-xbrand" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></symbol>
+</svg>
 
-    <!--
-      - #SIDEBAR
-    -->
+<!-- Floating nav -->
+<header class="nav" id="nav">
+  <a href="#top" class="brand" aria-label="Srihari D — home"><span class="brand-mark">SD</span><span class="brand-name">Srihari D</span></a>
+  <nav class="nav-links" id="nav-links" aria-label="Primary">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#approach">How I work</a>
+    <a href="#work">Work</a>
+    <a href="#resume">Resume</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="icon-btn theme-toggle" type="button" aria-label="Switch colour theme">
+      <svg class="icon sun"><use href="#i-sun"/></svg>
+      <svg class="icon moon"><use href="#i-moon"/></svg>
+    </button>
+    <a class="btn btn-sm btn-primary nav-cta" href="#contact">Let’s talk</a>
+    <button class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false">
+      <svg class="icon"><use href="#i-menu"/></svg>
+    </button>
+  </div>
+</header>
 
-    <aside class="sidebar" data-sidebar>
+<main id="top">
 
-      <div class="sidebar-info">
-
-        <figure class="avatar-box">
-          <img src="./assets/images/Srihari images.jpeg" alt="Srihari D" width="80">
-        </figure>
-
-        <div class="info-content">
-          <h1 class="name" title="Srihari D">Srihari D</h1>
-
-          <p class="title">Senior Process Associate</p>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <span class="chip anim d1"><span class="dot"></span>Senior Process Associate · Coimbatore, India</span>
+      <p class="hello anim d2">Hi, I’m <strong>Srihari D</strong> — data operations, automation &amp; Power BI dashboards.</p>
+      <h1 class="anim d3">Turning <s class="strike">manual</s> data work into <em>automated</em> tools.</h1>
+      <div class="hero-bottom anim d4">
+        <p class="hero-lead" id="hero-lead"></p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#work">See my work <svg class="icon icon-move"><use href="#i-arrow"/></svg></a>
+          <a class="btn" href="https://docs.google.com/document/d/1MfJofHy4WoBG5Cb1n62vxmACg6CjWUeE/edit?usp=drive_link&amp;ouid=115647876659331589131&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener"><svg class="icon"><use href="#i-download"/></svg> Download CV</a>
         </div>
-
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Contacts</span>
-
-          <ion-icon name="chevron-down"></ion-icon>
-        </button>
-
       </div>
 
-      <div class="sidebar-info_more">
+      <div class="bento anim d5">
+        <div class="tile spot t-term">
+          <div class="term-top"><i></i><i></i><i></i><span>~/automation — zsh</span></div>
+          <div class="terminal" id="terminal" aria-hidden="true"></div>
+        </div>
+        <div class="tile spot">
+          <span class="tile-label"><svg class="icon"><use href="#i-brief"/></svg>Experience</span>
+          <div class="spark" aria-hidden="true"><i style="height:30%"></i><i style="height:48%"></i><i style="height:42%"></i><i style="height:66%"></i><i style="height:78%"></i><i style="height:100%"></i></div>
+          <div class="stat-num grad-text">4+ yrs</div>
+          <p class="stat-sub">in data operations &amp; quality control</p>
+        </div>
+        <div class="tile spot">
+          <span class="tile-label"><svg class="icon"><use href="#i-zap"/></svg>Built</span>
+          <div class="cat-dots" aria-hidden="true"><i style="background:var(--accent)"></i><i style="background:var(--info)"></i><i style="background:var(--violet)"></i><i style="background:var(--ok)"></i></div>
+          <div class="stat-num grad-text">7</div>
+          <p class="stat-sub">automation tools, apps &amp; frameworks</p>
+        </div>
+        <div class="tile spot t-loc">
+          <span class="tile-label"><svg class="icon"><use href="#i-pin"/></svg>Based in</span>
+          <span class="pin" aria-hidden="true"></span>
+          <div class="loc-name">Coimbatore, India</div>
+          <div class="clock"><span id="clock">--:--</span> IST · local time</div>
+        </div>
+        <div class="tile spot">
+          <span class="tile-label"><svg class="icon"><use href="#i-spark"/></svg>I build</span>
+          <span class="rot-word" id="rot-word" data-words="automation pipelines|internal web apps|Power BI dashboards|data QC tools|AI-assisted workflows"><span>automation pipelines</span></span>
+        </div>
+        <div class="tile t-marquee">
+          <div class="marquee"><div class="marquee-track" id="marquee"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-        <div class="separator"></div>
+  <!-- About -->
+  <section id="about">
+    <div class="container about-grid">
+      <div class="section-head reveal">
+        <span class="eyebrow">About me</span>
+        <h2 class="section-title">Accuracy first, then <em>speed</em>.</h2>
+      </div>
+      <div>
+        <div class="about-text reveal">
+          <p>I’m a BCA graduate with over 3 years of experience working as a Senior Process Associate, specializing in data handling, e-commerce operations, and image annotation. In my current role, I focus on ensuring data accuracy, validating workflows, and delivering high-quality outputs while improving turnaround time through structured analysis.</p>
+          <p>I have practical experience in managing product listings, maintaining catalogs, tracking inventory, and working with structured datasets such as JSON and .tar files. I’ve also worked on image and graph annotation using tools like Adobe Photoshop and annotation platforms.</p>
+        </div>
+        <div class="info-grid">
+          <div class="tile spot info reveal">
+            <span class="info-ico"><svg class="icon"><use href="#i-mail"/></svg></span>
+            <div><small>Email</small><a href="mailto:sriharidurai141@gmail.com">sriharidurai141@gmail.com</a></div>
+          </div>
+          <div class="tile spot info reveal">
+            <span class="info-ico"><svg class="icon"><use href="#i-cal"/></svg></span>
+            <div><small>Birthday</small><time datetime="2001-06-14">June 14, 2001</time></div>
+          </div>
+          <div class="tile spot info reveal">
+            <span class="info-ico"><svg class="icon"><use href="#i-pin"/></svg></span>
+            <div><small>Location</small><address>Townhall, Coimbatore, India</address></div>
+          </div>
+          <div class="tile spot info reveal">
+            <span class="info-ico"><svg class="icon"><use href="#i-brief"/></svg></span>
+            <div><small>Current role</small><span>Senior Process Associate</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-        <ul class="contacts-list">
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">What I’m doing</span>
+        <h2 class="section-title">Day-to-day <em>expertise</em>.</h2>
+      </div>
+      <div class="services">
+        <article class="tile spot service reveal">
+          <div class="service-top"><span class="service-ico"><svg class="icon"><use href="#i-db"/></svg></span><span class="service-n">01</span></div>
+          <h3>Data Handling &amp; Process Support</h3>
+          <p>I work as a Senior Process Associate, focusing on data handling and process support. My role involves ensuring accuracy, validating workflows, and delivering high-quality outputs. I perform regular quality checks and coordinate with teams to maintain smooth operations. I aim to improve efficiency and reduce turnaround time through structured analysis.</p>
+        </article>
+        <article class="tile spot service reveal">
+          <div class="service-top"><span class="service-ico"><svg class="icon"><use href="#i-cart"/></svg></span><span class="service-n">02</span></div>
+          <h3>E-Commerce Operations</h3>
+          <p>I manage e-commerce operations, including product listings, content updates, and catalog maintenance. I ensure pricing, variants, and product details are accurate and up to date. I also support inventory coordination and campaign-based web page creation. My work helps improve product visibility and overall user experience.</p>
+        </article>
+        <article class="tile spot service reveal">
+          <div class="service-top"><span class="service-ico"><svg class="icon"><use href="#i-image"/></svg></span><span class="service-n">03</span></div>
+          <h3>Image Annotation &amp; Data Processing</h3>
+          <p>I perform image and graph annotation using tools like Adobe Photoshop and annotation platforms. I work with structured datasets such as JSON and .tar files to reconstruct and validate data. This requires strong attention to detail and consistency. I focus on maintaining high data quality and accuracy.</p>
+        </article>
+        <article class="tile spot service reveal">
+          <div class="service-top"><span class="service-ico"><svg class="icon"><use href="#i-chart"/></svg></span><span class="service-n">04</span></div>
+          <h3>Power BI Dashboard Development</h3>
+          <p>I create interactive dashboards using Microsoft Power BI to visualize data and generate insights. I work with datasets to build reports that support decision-making and performance tracking. I focus on clear data representation, user-friendly design, and meaningful analytics. My goal is to turn raw data into actionable insights.</p>
+        </article>
+      </div>
+    </div>
+  </section>
 
-          <li class="contact-item">
+  <!-- How I work -->
+  <section id="approach">
+    <div class="container how-grid">
+      <div class="section-head reveal">
+        <span class="eyebrow">How I work</span>
+        <h2 class="section-title">From manual process to a tool the team can <em>run</em>.</h2>
+        <p class="section-lead">The same six steps sit behind every automation, dashboard and internal app I build.</p>
+      </div>
+      <div class="steps" id="steps">
+        <span class="steps-line" aria-hidden="true"></span>
+        <span class="steps-fill" id="steps-fill" aria-hidden="true"></span>
+        <ol id="process-grid"></ol>
+      </div>
+    </div>
+  </section>
 
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
+  <!-- Work -->
+  <section id="work">
+    <div class="container">
+      <div class="work-head">
+        <div class="section-head reveal">
+          <span class="eyebrow">Automation, dashboards &amp; tools</span>
+          <h2 class="section-title">Things I’ve built to make the work <em>faster</em>.</h2>
+          <p class="section-lead" id="work-lead"></p>
+        </div>
+        <div class="filters reveal" id="project-filters" role="toolbar" aria-label="Filter projects"></div>
+      </div>
+      <div class="projects" id="project-grid"></div>
+    </div>
+  </section>
+
+  <!-- Toolkit -->
+  <section id="toolkit">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Toolkit</span>
+        <h2 class="section-title">What these projects are <em>built with</em>.</h2>
+      </div>
+      <div class="toolkit" id="toolkit-grid"></div>
+    </div>
+  </section>
+
+  <!-- Resume -->
+  <section id="resume">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Resume</span>
+        <h2 class="section-title">Experience &amp; <em>education</em>.</h2>
+      </div>
+      <div class="resume-grid">
+        <div class="tile spot resume-col reveal">
+          <h3><span class="tool-ico"><svg class="icon"><use href="#i-brief"/></svg></span> Experience</h3>
+          <div class="tl">
+            <div class="tl-item">
+              <span class="when">2024 — Present</span>
+              <h4>Senior Process Associate</h4>
             </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Email</p>
-
-              <a href="mailto:sriharidurai141@gmail.com" class="contact-link">sriharidurai141@gmail.com</a>
+            <div class="tl-item muted">
+              <span class="when">2022 — 2024</span>
+              <h4>Process Associate</h4>
             </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
+          </div>
+        </div>
+        <div class="tile spot resume-col reveal">
+          <h3><span class="tool-ico"><svg class="icon"><use href="#i-grad"/></svg></span> Education</h3>
+          <div class="tl">
+            <div class="tl-item">
+              <span class="when">2019 — 2022</span>
+              <h4>VLB JANAKIAMMAL College of Arts and Science, Coimbatore</h4>
+              <p>Bachelor of Computer Applications (BCA)</p>
             </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Phone</p>
-
-              <a href="tel:+12133522795" class="contact-link">xxxxxxx</a>
+            <div class="tl-item muted">
+              <span class="when">2018 — 2019</span>
+              <h4>CSI Boys Higher Secondary School, Coimbatore</h4>
+              <p>Higher Secondary</p>
             </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Birthday</p>
-
-              <time datetime="2001-06-14">June 14, 2001</time>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Location</p>
-
-              <address>Townhall, Coimbatore, India</address>
-            </div>
-
-          </li>
-
-        </ul>
-
-        <div class="separator"></div>
-
-        <ul class="social-list">
-          <li class="social-item">
-            <a href="https://in.linkedin.com/in/srihari-durai-7526541a5" class="social-link">
-              <ion-icon name="logo-LinkedIn"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://www.facebook.com/srihari.durai.5/" class="social-link">
-              <ion-icon name="logo-facebook"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://x.com/Srihari62010812/" class="social-link">
-              <ion-icon name="logo-twitter"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://www.instagram.com/shofficial1406/?__pwa=1#" class="social-link">
-              <ion-icon name="logo-instagram"></ion-icon>
-            </a>
-          </li>
-
-        </ul>
-
+          </div>
+        </div>
       </div>
 
-    </aside>
-
-
-
-
-
-    <!--
-      - #main-content
-    -->
-
-    <div class="main-content">
-
-      <!--
-        - #NAVBAR
-      -->
-
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
-          </li>
-
-         
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
-          </li>
-
-        </ul>
-
-      </nav>
-
-
-
-
-
-      <!--
-        - #ABOUT
-      -->
-
-      <article class="about  active" data-page="about">
-
-        <header>
-          <h2 class="h2 article-title">About me</h2>
-        </header>
-
-        <section class="about-text">
-          <p>
-           I’m a BCA graduate with over 3 years of experience working as a Senior Process Associate, specializing in data handling, e-commerce operations, and image annotation. 
-            In my current role, I focus on ensuring data accuracy, validating workflows, and delivering high-quality outputs while improving turnaround time through structured analysis.
- 
-          
-          </p>
-
-          <p>
-          I have practical experience in managing product listings, maintaining catalogs, tracking inventory, and working with structured datasets such as JSON and .tar files. 
-            I’ve also worked on image and graph annotation using tools like Adobe Photoshop and annotation platforms.</p>
-        </section>
-
-
-        <!--
-          - service
-        -->
-
-        <section class="service">
-
-          <h3 class="h3 service-title">What i'm doing</h3>
-
-          <ul class="service-list">
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-design.svg
-                " alt="design icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Data Handling & Process Support</h4>
-
-                <p class="service-item-text">
-                  I work as a Senior Process Associate, focusing on data handling and process support. My role involves ensuring accuracy, validating workflows, and delivering high-quality outputs. I perform regular quality checks and coordinate with teams to maintain smooth operations. I aim to improve efficiency and reduce turnaround time through structured analysis.
-
-
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">E-Commerce Operations</h4>
-
-                <p class="service-item-text">
-                I manage e-commerce operations, including product listings, content updates, and catalog maintenance. I ensure pricing, variants, and product details are accurate and up to date. I also support inventory coordination and campaign-based web page creation. My work helps improve product visibility and overall user experience.
-
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-app.svg" alt="mobile app icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Image Annotation & Data Processing</h4>
-
-                <p class="service-item-text">
-                 I perform image and graph annotation using tools like Adobe Photoshop and annotation platforms. I work with structured datasets such as JSON and .tar files to reconstruct and validate data. This requires strong attention to detail and consistency. I focus on maintaining high data quality and accuracy.
-
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-photo.svg" alt="camera icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Power BI Dashboard Development</h4>
-
-                <p class="service-item-text">
-                I create interactive dashboards using Microsoft Power BI to visualize data and generate insights. I work with datasets to build reports that support decision-making and performance tracking. I focus on clear data representation, user-friendly design, and meaningful analytics. My goal is to turn raw data into actionable insights.
-                
-                </p>
-              </div>
-
-            </li>
-
-          </ul>
-
-        </section>
-
-
-        <!--
-          - testimonials
-        -->
-
-
-
-       
-        <div class="modal-container" data-modal-container>
-
-          <div class="overlay" data-overlay></div>
-
-          <section class="testimonials-modal">
-
-            <button class="modal-close-btn" data-modal-close-btn>
-              <ion-icon name="close-outline"></ion-icon>
-            </button>
-
-            <div class="modal-img-wrapper">
-              <figure class="modal-avatar-box">
-                <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="80" data-modal-img>
-              </figure>
-
-              <img src="./assets/images/icon-quote.svg" alt="quote icon">
-            </div>
-
-            <div class="modal-content">
-
-              <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
-
-              <time datetime="2021-06-14">14 June, 2021</time>
-
-              <div data-modal-text>
-                <p>
-                  Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                  lot of experience
-                  and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                  consectetur adipiscing
-                  elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                </p>
-              </div>
-
-            </div>
-
-          </section>
-
+      <div class="tile skills reveal">
+        <h3><span class="tool-ico"><svg class="icon"><use href="#i-layers"/></svg></span> My skills</h3>
+        <div class="rings">
+          <div class="ring-card"><div class="ring-wrap"><div class="ring" data-val="80"></div><div class="ring-val">80%</div></div><span>Data Analysis &amp; Reporting</span></div>
+          <div class="ring-card"><div class="ring-wrap"><div class="ring" data-val="70"></div><div class="ring-val">70%</div></div><span>Photoshop</span></div>
+          <div class="ring-card"><div class="ring-wrap"><div class="ring" data-val="90"></div><div class="ring-val">90%</div></div><span>E-Commerce Operations</span></div>
+          <div class="ring-card"><div class="ring-wrap"><div class="ring" data-val="50"></div><div class="ring-val">50%</div></div><span>WordPress</span></div>
+        </div>
+      </div>
+
+      <div class="tile cv-banner reveal">
+        <div>
+          <h3>Want the full picture?</h3>
+          <p>Grab my CV.</p>
+        </div>
+        <a class="btn btn-grad" href="https://docs.google.com/document/d/1MfJofHy4WoBG5Cb1n62vxmACg6CjWUeE/edit?usp=drive_link&amp;ouid=115647876659331589131&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener"><svg class="icon"><use href="#i-download"/></svg> Download My CV Here</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-hero reveal">
+        <span class="eyebrow">Contact</span>
+        <h2 class="display">Let’s build something <em>useful</em>.</h2>
+        <p class="section-lead">Have a repetitive process that eats hours every week, or a dataset that needs a dashboard? Send me a message.</p>
+        <a class="big-mail" href="mailto:sriharidurai141@gmail.com">sriharidurai141@gmail.com <svg class="icon"><use href="#i-arrow-ur"/></svg></a>
+      </div>
+
+      <div class="contact-grid">
+        <form class="tile spot form reveal" id="contact-form" data-to="sriharidurai141@gmail.com" novalidate>
+          <h3>Contact Form</h3>
+          <div class="form-row">
+            <div class="field"><label for="f-name">Full name</label><input id="f-name" name="fullname" type="text" required autocomplete="name"></div>
+            <div class="field"><label for="f-email">Email address</label><input id="f-email" name="email" type="email" required autocomplete="email"></div>
+          </div>
+          <div class="field"><label for="f-msg">Your message</label><textarea id="f-msg" name="message" required></textarea></div>
+          <button class="btn btn-grad" type="submit"><svg class="icon"><use href="#i-send"/></svg> Send Message</button>
+          <p class="form-note">Opens your email app with the message ready to send.</p>
+        </form>
+
+        <div class="tile map-tile reveal">
+          <iframe title="Map — Townhall, Coimbatore" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2809.919900060411!2d76.9594398731731!3d10.997376755083168!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba859098664458d%3A0x12e7a2547f35f619!2sEast%2C%20113%2C%20Oppanakara%20St.%2C%20Area%2C%20Coimbatore%2C%20Tamil%20Nadu%20641001!5e1!3m2!1sen!2sin!4v1754665046630!5m2!1sen!2sin"></iframe>
+          <span class="chip map-badge"><span class="dot"></span>Townhall, Coimbatore</span>
         </div>
 
-
-        <!--
-          - clients
-        -->
-
-        
-
-      </article>
-
-
-
-
-
-      <!--
-        - #RESUME
-      -->
-
-      <article class="resume" data-page="resume">
-
-        <header>
-          <h2 class="h2 article-title">Resume</h2>
-        </header>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Education</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title"> VLB JANAKIAMMAL College of Arts and Science, Coimbatore.</h4>
-
-              <span>2019 – 2022</span>
-
-              <p class="timeline-text">
-                Bachelor of Computer Applications (BCA)              
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">CSI Boys Higher Secondary School, Coimbatore</h4>
-
-              <span>2018 — 2019</span>
-
-              <p class="timeline-text">
-                Higher Secondary
-              </p>
-
-            </li>
-
-
-          </ol>
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Experience</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Senior Process Associate</h4>
-
-              <span>2024 — Present</span>
-
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Process Associate</h4>
-
-              <span>2022 — 2024</span>
-
-
-            </li>
-
-
-          </ol>
-
-        </section>
-
-        <section class="skill">
-
-          <h3 class="h3 skills-title">My skills</h3>
-
-          <ul class="skills-list content-card">
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Data Analysis & Reporting</h5>
-                <data value="80">80%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Photoshop</h5>
-                <data value="70">70%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 70%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">E-Commerce Operations</h5>
-                <data value="90">90%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 90%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">WordPress</h5>
-                <data value="50">50%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 50%;"></div>
-              </div>
-
-            </li>
-
-          </ul>
-
-        </section>
-
-        <section class="CV1">
-
-  <h3 class="h3 skills-title">CV</h3>
-
-  <!-- Wrap the button in an anchor tag to redirect -->
-  <a href="https://docs.google.com/document/d/1MfJofHy4WoBG5Cb1n62vxmACg6CjWUeE/edit?usp=drive_link&ouid=115647876659331589131&rtpof=true&sd=true">
-    <button class="CV-btn" type="button" data-form-btn>
-      <ion-icon name="Download"></ion-icon>
-      <span>Download My CV Here</span>
-    </button>
-  </a>
-
-</section>
-
-
-      </article>
-
-
-
-
-
-      <!--
-        - #PORTFOLIO
-      -->
-
-      <article class="portfolio" data-page="portfolio">
-
-        <header>
-          <h2 class="h2 article-title">Portfolio</h2>
-        </header>
-
-        <section class="projects">
-
-          <ul class="filter-list">
-
-            <li class="filter-item">
-              <button class="active" data-filter-btn>All</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Web design</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Applications</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Web development</button>
-            </li>
-
-          </ul>
-
-          <div class="filter-select-box">
-
-            <button class="filter-select" data-select>
-
-              <div class="select-value" data-selecct-value>Select category</div>
-
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div>
-
-            </button>
-
-            <ul class="select-list">
-
-              <li class="select-item">
-                <button data-select-item>All</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Web design</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Applications</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Web development</button>
-              </li>
-
-            </ul>
-
-          </div>
-
-          <ul class="project-list">
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-1.jpg" alt="finance" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Finance</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-2.png" alt="orizon" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Orizon</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-3.jpg" alt="fundo" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Fundo</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-4.png" alt="brawlhalla" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Brawlhalla</h3>
-
-                <p class="project-category">Applications</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-5.png" alt="dsm." loading="lazy">
-                </figure>
-
-                <h3 class="project-title">DSM.</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-6.png" alt="metaspark" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">MetaSpark</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-7.png" alt="summary" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Summary</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-8.jpg" alt="task manager" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Task Manager</h3>
-
-                <p class="project-category">Applications</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-9.png" alt="arrival" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Arrival</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #BLOG
-      -->
-
-      
-
-
-
-
-      <!--
-        - #CONTACT
-      -->
-
-      <article class="contact" data-page="contact">
-
-        <header>
-          <h2 class="h2 article-title">Contact</h2>
-        </header>
-
-        <section class="mapbox" data-mapbox>
-          <figure>
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2809.919900060411!2d76.9594398731731!3d10.997376755083168!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba859098664458d%3A0x12e7a2547f35f619!2sEast%2C%20113%2C%20Oppanakara%20St.%2C%20Area%2C%20Coimbatore%2C%20Tamil%20Nadu%20641001!5e1!3m2!1sen!2sin!4v1754665046630!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-        </section>
-
-       <section class="contact-form">
-  <h3 class="h3 form-title">Contact Form</h3>
-
-  <!-- Action is handled by JavaScript -->
-  <form id="contactForm" class="form" data-form>
-
-    <div class="input-wrapper">
-      <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
-      <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
+        <div class="tile social-tile reveal">
+          <a class="social-link" href="https://in.linkedin.com/in/srihari-durai-7526541a5" target="_blank" rel="noopener"><span class="s-ico"><svg class="icon"><use href="#i-linkedin"/></svg></span><span><b>LinkedIn</b><small>Professional profile</small></span><svg class="icon go"><use href="#i-arrow-ur"/></svg></a>
+          <a class="social-link" href="https://x.com/Srihari62010812/" target="_blank" rel="noopener"><span class="s-ico"><svg class="icon"><use href="#i-xbrand"/></svg></span><span><b>X (Twitter)</b><small>@Srihari62010812</small></span><svg class="icon go"><use href="#i-arrow-ur"/></svg></a>
+          <a class="social-link" href="https://www.instagram.com/shofficial1406/" target="_blank" rel="noopener"><span class="s-ico"><svg class="icon"><use href="#i-instagram"/></svg></span><span><b>Instagram</b><small>@shofficial1406</small></span><svg class="icon go"><use href="#i-arrow-ur"/></svg></a>
+          <a class="social-link" href="https://www.facebook.com/srihari.durai.5/" target="_blank" rel="noopener"><span class="s-ico"><svg class="icon"><use href="#i-facebook"/></svg></span><span><b>Facebook</b><small>srihari.durai.5</small></span><svg class="icon go"><use href="#i-arrow-ur"/></svg></a>
+        </div>
+      </div>
     </div>
+  </section>
 
-    <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
+</main>
 
-    <button class="form-btn" type="submit" data-form-btn>
-      <ion-icon name="paper-plane"></ion-icon>
-      <span>Send Message</span>
-    </button>
-
-  </form>
-
-  <script>
-    document.getElementById('contactForm').addEventListener('submit', function(event) {
-      event.preventDefault();
-
-      var fullname = document.querySelector('[name="fullname"]').value;
-      var email = document.querySelector('[name="email"]').value;
-      var message = document.querySelector('[name="message"]').value;
-
-      // Construct the mailto link with your email
-      var mailtoLink = 'mailto:sriharidurai141@gmail.com?subject=New%20Contact%20Form%20Message' +
-                       '&body=Full Name: ' + encodeURIComponent(fullname) + '%0A' +
-                       'Email: ' + encodeURIComponent(email) + '%0A' +
-                       'Message: ' + encodeURIComponent(message);
-
-      // Redirect to the email client with pre-filled data
-      window.location.href = mailtoLink;
-    });
-  </script>
-</section>
-
-
-
-      </article>
-
+<footer class="footer">
+  <div class="container">
+    <div class="footer-mark" aria-hidden="true">Srihari D</div>
+    <div class="footer-row">
+      <p>© <span id="year">2026</span> Srihari D · Coimbatore, India</p>
+      <a class="back-top" href="#top">Back to top <svg class="icon"><use href="#i-arrow-up"/></svg></a>
     </div>
+  </div>
+</footer>
 
-  </main>
+<!-- Case-study drawer -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-head">
+      <span class="mono" id="modal-label">case-study</span>
+      <button class="icon-btn modal-close" type="button" data-close aria-label="Close"><svg class="icon"><use href="#i-x"/></svg></button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
 
-
-
-
-
-
-  <!--
-    - custom js link
-  -->
-  <script src="./assets/js/script.js"></script>
-
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
+<script src="./assets/js/visuals.js"></script>
+<script src="./assets/js/projects.js"></script>
+<script src="./assets/js/script.js"></script>
 </body>
-
 </html>
